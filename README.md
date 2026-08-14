@@ -178,7 +178,7 @@ I'm particularly interested in:
 
 <br>
 
-##🌱 Currently Exploring
+## 🌱 Currently Exploring
 
 <table> <tr>
 
@@ -231,7 +231,7 @@ Biomedical AI
 </td>
 
 </tr> </table>
----
+
 
 ## 💭
 
