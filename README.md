@@ -34,7 +34,7 @@ I enjoy building, experimenting and turning ideas into working AI systems — es
 
 Currently exploring AI for **biomedical image analysis**, with a focus on **microscopic image analysis, object detection, image segmentation and morphological analysis**.
 
----
+
 
 ⚡ Skills
 Artificial Intelligence
@@ -152,7 +152,7 @@ An AI project exploring intelligent text generation and interaction.
 </tr>
 </table>
 
----
+
 
 🔬 Research
 
@@ -241,7 +241,7 @@ I believe the best way to understand AI is to **build with it**.
 
 </div>
 
----
+
 
 <div align="center">
 
