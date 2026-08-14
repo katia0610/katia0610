@@ -32,61 +32,26 @@ Currently exploring AI for **biomedical image analysis**, with a focus on **micr
 
 ---
 
-## ⚡ Skills
+⚡ Skills
+Artificial Intelligence
 
-### Artificial Intelligence
+<p> <img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=scikit-learn&logoColor=white"/> <img src="https://img.shields.io/badge/Deep%20Learning-EF4444?style=for-the-badge&logo=pytorch&logoColor=white"/> <img src="https://img.shields.io/badge/NLP-7C3AED?style=for-the-badge"/> <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white"/> <img src="https://img.shields.io/badge/RAG-2563EB?style=for-the-badge"/> <img src="https://img.shields.io/badge/Generative%20AI-EC4899?style=for-the-badge"/> </p>
 
-<p>
-<img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Deep%20Learning-EF4444?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/NLP-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/RAG-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Generative%20AI-EC4899?style=for-the-badge"/>
-</p>
+👁️ Computer Vision & Biomedical AI
 
-### 👁️ Computer Vision & Biomedical AI
+<p> <img src="https://img.shields.io/badge/Computer%20Vision-4F46E5?style=for-the-badge"/> <img src="https://img.shields.io/badge/Object%20Detection-7C3AED?style=for-the-badge"/> <img src="https://img.shields.io/badge/Image%20Segmentation-9333EA?style=for-the-badge"/> <img src="https://img.shields.io/badge/Medical%20Imaging-DB2777?style=for-the-badge"/> <img src="https://img.shields.io/badge/Microscopic%20Image%20Analysis-C026D3?style=for-the-badge"/> <img src="https://img.shields.io/badge/Morphological%20Analysis-BD1B7B?style=for-the-badge"/> </p>
 
-<p>
-<img src="https://img.shields.io/badge/Computer%20Vision-4F46E5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Object%20Detection-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Image%20Segmentation-9333EA?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Medical%20Imaging-DB2777?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Microscopic%20Image%20Analysis-C026D3?style=for-the-badge"/>
-</p>
+Languages & Frameworks
 
-`Detection` · `Segmentation` · `Image Analysis` · `Morphological Analysis` · `Deep Learning`
+<p> <img src="https://skillicons.dev/icons?i=python" width="48"/> <img src="https://skillicons.dev/icons?i=javascript" width="48"/> <img src="https://skillicons.dev/icons?i=react" width="48"/> <img src="https://skillicons.dev/icons?i=pytorch" width="48"/> <img src="https://skillicons.dev/icons?i=tensorflow" width="48"/> <img src="https://skillicons.dev/icons?i=fastapi" width="48"/> </p>
 
-### Languages & Frameworks
+LLM & AI Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=python" width="48"/>
-<img src="https://skillicons.dev/icons?i=javascript" width="48"/>
-<img src="https://skillicons.dev/icons?i=react" width="48"/>
-<img src="https://skillicons.dev/icons?i=pytorch" width="48"/>
-<img src="https://skillicons.dev/icons?i=tensorflow" width="48"/>
-<img src="https://skillicons.dev/icons?i=fastapi" width="48"/>
-</p>
+<p> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge"/> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/> <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/> <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge"/> <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge"/> </p>
 
-### LLM & AI Tools
+Data, Retrieval & Infrastructure
 
-<p>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge"/>
-</p>
-
-### Data, Retrieval & Infrastructure
-
-<p>
-<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ChromaDB-5B21B6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-</p>
+<p> <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge"/> <img src="https://img.shields.io/badge/ChromaDB-5B21B6?style=for-the-badge"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/> </p>
 
 
 ## 🚀 Selected Projects
@@ -185,65 +150,81 @@ An AI project exploring intelligent text generation and interaction.
 
 ---
 
-## 🔬 Research
+🔬 Research
 
 I'm particularly interested in:
 
 <p align="center">
 
-🧠 **Large Language Models**
-  •  
-🔎 **Retrieval-Augmented Generation**
-  •  
-🌐 **Multimodal AI**
+🧠 Large Language Models
+  •  
+🔎 Retrieval-Augmented Generation
+  •  
+🌐 Multimodal AI
 
 <br><br>
 
-📚 **Information Retrieval**
-  •  
-✍️ **AI Summarization**
-  •  
-📊 **LLM Evaluation**
+📚 Information Retrieval
+  •  
+✍️ AI Summarization
+  •  
+📊 LLM Evaluation
 
 </p>
 
----
+🌱 Currently Exploring
 
-## 🌱 Currently Exploring
+<table> <tr>
 
-<table>
-<tr>
 <td align="center" width="25%">
 
-### 🧠
+🏥
 
-**LLMs**
+Medical AI
+
+<br>
+
+<img src="https://img.shields.io/badge/Healthcare%20AI-DB2777?style=flat-square"/>
 
 </td>
+
 <td align="center" width="25%">
 
-### 🔎
+🔬
 
-**RAG**
+Medical Imaging
+
+<br>
+
+<img src="https://img.shields.io/badge/Image%20Analysis-C026D3?style=flat-square"/>
 
 </td>
+
 <td align="center" width="25%">
 
-### 🌐
+👁️
 
-**Multimodal AI**
+Computer Vision
+
+<br>
+
+<img src="https://img.shields.io/badge/Detection%20%26%20Segmentation-7C3AED?style=flat-square"/>
 
 </td>
+
 <td align="center" width="25%">
 
-### 🔬
+🧬
 
-**AI Research**
+Biomedical AI
+
+<br>
+
+<img src="https://img.shields.io/badge/Biomedical%20Image%20Analysis-9333EA?style=flat-square"/>
 
 </td>
-</tr>
-</table>
 
+</tr> </table>
 ---
 
 ## 💭
