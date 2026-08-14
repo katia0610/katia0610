@@ -10,11 +10,15 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/katia-bair-1b6855280/">
-    <img src="https://img.shields.io/badge/LinkedIn-Katia%20Bair-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://skillicons.dev/icons?i=linkedin" width="42" />
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
   <a href="mailto:bairkatia@gmail.com">
-    <img src="https://img.shields.io/badge/Email-bairkatia%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://skillicons.dev/icons?i=gmail" width="42" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/katia0610">
+    <img src="https://skillicons.dev/icons?i=github" width="42" />
   </a>
 </p>
 
