@@ -162,8 +162,6 @@ I'm particularly interested in:
   •  
 🌐 Multimodal AI
 
-<br><br>
-
 📚 Information Retrieval
   •  
 ✍️ AI Summarization
