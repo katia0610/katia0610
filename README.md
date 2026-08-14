@@ -86,6 +86,28 @@ Currently exploring how AI can become more **useful, reliable and context-aware*
 
 <td width="50%" valign="top">
 
+### 🔬 Sperm Morphology Analysis
+
+**Biomedical AI · Computer Vision · Medical Imaging**
+
+An ongoing research project focused on the **automated morphological analysis of spermatozoa from microscopic images using Artificial Intelligence**.
+
+The project explores AI-based approaches for **detection, segmentation and morphological classification**, with the goal of supporting automated sperm analysis.
+
+<br>
+
+`Computer Vision` `Deep Learning` `Detection` `Segmentation`
+
+<br><br>
+
+<a href="#">
+<img src="https://img.shields.io/badge/ONGOING%20RESEARCH-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
 ### 📰 Multimodal News Summarizer
 
 **LLMs · RAG · Multimodal AI**
@@ -103,6 +125,10 @@ A multimodal AI system for summarizing heterogeneous content such as **PDF, imag
 </a>
 
 </td>
+
+</tr>
+
+<tr>
 
 <td width="50%" valign="top">
 
@@ -124,10 +150,6 @@ An intelligent legal assistant designed to answer questions about the **Algerian
 
 </td>
 
-</tr>
-
-<tr>
-
 <td width="50%" valign="top">
 
 ### 📖 Storyteller
@@ -143,26 +165,6 @@ An AI project exploring intelligent text generation and interaction.
 <br><br>
 
 <a href="https://github.com/katia0610/Storyteller">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 📊 Machine Learning Project
-
-**Machine Learning · Data Science**
-
-A machine learning project focused on experimentation and predictive modeling.
-
-<br>
-
-`Python` `Machine Learning`
-
-<br><br>
-
-<a href="https://github.com/katia0610/Projet_machineLearning">
 <img src="https://img.shields.io/badge/VIEW%20PROJECT-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
