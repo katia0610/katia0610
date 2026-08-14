@@ -10,23 +10,21 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/katia-bair-1b6855280/">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="42" />
+    <img src="https://skillicons.dev/icons?i=linkedin" width="35" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="mailto:bairkatia@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" width="42" />
+    <img src="https://skillicons.dev/icons?i=gmail" width="35" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://github.com/katia0610">
-    <img src="https://skillicons.dev/icons?i=github" width="42" />
+    <img src="https://skillicons.dev/icons?i=github" width="35" />
   </a>
 </p>
 
 </div>
 
 <br>
-
----
 
 ## 🧠 About
 
