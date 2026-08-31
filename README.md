@@ -134,13 +134,13 @@ An intelligent legal assistant designed to answer questions about the **Algerian
 
 ### 📖 Storyteller
 
-**AI · NLP · Application**
+**AI · LLMs · Application**
 
-An AI project exploring intelligent text generation and interaction.
+An AI project exploring intelligent text generation and text to speech conversion.
 
 <br>
 
-`Python` `AI` `NLP`
+`Python` `AI` `LLM` `TTS` 
 
 <br><br>
 
